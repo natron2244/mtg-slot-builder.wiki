@@ -1,4 +1,4 @@
-{
+`{
   "name": "My Cube",
   "description": "My Awesome Cube",
   "cards": [
@@ -70,4 +70,4 @@
     }
     // ... rest of ratings
   ]
-}
+}`
